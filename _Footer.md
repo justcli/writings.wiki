@@ -1,1 +1,0 @@
-[Back to writings](https://github.com/justcli/writings)
