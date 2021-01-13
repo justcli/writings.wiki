@@ -1,1 +1,1 @@
-[Back to wirtings](https://github.com/justcli/writings)
+[Back to writings](https://github.com/justcli/writings)
