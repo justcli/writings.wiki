@@ -28,7 +28,7 @@ Do pre-release test manually - Do ad-hoc and fresh (not pre-documented) testing 
 
 ### Why split the role among the test team members?
 
-Testing is an art. The core job of a tester is to imagine and write test scenarios. Execution is secondary. That is what drives the role split among testers. That does not mean a test engineer should not write test scenarios. Perfecting the art of creating scenarios is the main objective of any test professional. So, as a test engineer gains experience, he moves more and more into scenario writing.
+Testing is an art. The core job of a tester is to imagine and write test scenarios. Execution is secondary. That is what drives the role split among testers. That does not mean a test engineer should not write test scenarios. Perfecting the art of creating scenarios is the main goal of any test professional. So, as a test engineer gains experience, he moves more and more into scenario writing.
 
 ### How can one ensure that Minimum Viable Test remains a time-bound effort?
 
