@@ -23,7 +23,7 @@ The solution to this SQL or NoSQL puzzle is not universal. For big systems, it i
 
 — or, your data write rate is not high and you do not expect it to rise exponentially and you have SQL expertise in your team.
 
-In real life, NoSQL rarely replaces SQL completely. Rather, the scope of SQL-managed data is limited and NoSQL is used for most data.
+In real life, NoSQL rarely replaces SQL completely. Rather, the scope of SQL-managed data is limited and NoSQL is used for most of the data.
 
 It is worth noting that with the selection of SQL database, you must be ready with necessary resources like a DBA, SQL programmers etc. These skillsets are increasingly becoming rarer.
 
