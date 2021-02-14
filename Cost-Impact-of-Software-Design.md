@@ -17,9 +17,13 @@ I propose that cost estimation be made an integral part of the software design p
 Such a practice would make the developers responsible for their technology choices. For people in higher pay-grades, it would help understand the cost weight of the software.
 
 To implement this idea you must -
+
 	- ask your developers to estimate the running cost of the software
+
 	- ask them to write down the costing details in the architecture document
+
 	- prepare your test team for the responsibility of benchmarking
+
 	- make the developers responsible for their estimate
 
 P.S. The running cost of the software may not be important for companies with deep pocket. But for majority of companies, it is important.
