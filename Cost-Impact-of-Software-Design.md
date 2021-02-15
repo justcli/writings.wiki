@@ -9,7 +9,7 @@ To explain it better, let me tell you a story. A company budgeted a small team t
 	- The selection of technology was also influenced by its impact on the team member’s resume.
 
 	- The default strategy of the team was - “If it’s good for the Facebooks and Twitters of the world, 
-          it must be good for us”.
+      it must be good for us”.
 
 I have seen many projects go the same way. I am yet to see a project where cost estimation was done.
 
