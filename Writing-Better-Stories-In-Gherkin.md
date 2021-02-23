@@ -5,8 +5,8 @@ Gherkin language was developed to write use-case stories in simple english. Thes
 Before writing your scenarios in Gherkin, imagine you are sitting next to your friend. Whatever you would tell him to explain the scenario, is what you should try to put into writing. Lets look at the following web page.
 
 
-![](https://telegra.ph/file/dbb25c7aefe5bcbc1fb1f.png)
 
+![](https://github.com/justcli/writings/blob/main/images/gherkin.png)
 Google Create Account Page
 
 
