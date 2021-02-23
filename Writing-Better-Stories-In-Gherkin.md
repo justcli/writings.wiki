@@ -7,7 +7,8 @@ Before writing your scenarios in Gherkin, imagine you are sitting next to your f
 
 
 ![](https://github.com/justcli/writings/blob/main/images/gherkin.png)
-Google Create Account Page
+_Google Create Account Page_
+
 
 
 Let’s say you want to explain a scenario that will verify the basic function of this page to your friend. You would probably tell something like the following to your friend -
